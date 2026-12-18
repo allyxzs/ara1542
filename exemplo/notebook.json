@@ -1,0 +1,60 @@
+{
+  "age": 10,
+  "flag": false,
+  "items": [
+    {
+      "title": "Birth certificate and documents",
+      "category": "identity",
+      "status": "done",
+      "weight": 3,
+      "days": 0,
+      "evidence": true,
+      "severity": 2
+    },
+    {
+      "title": "Vaccination card up to date",
+      "category": "health",
+      "status": "progress",
+      "weight": 3,
+      "days": 7,
+      "evidence": true,
+      "severity": 3
+    },
+    {
+      "title": "School enrollment confirmed",
+      "category": "education",
+      "status": "done",
+      "weight": 3,
+      "days": 0,
+      "evidence": true,
+      "severity": 2
+    },
+    {
+      "title": "Safe play and leisure time",
+      "category": "play",
+      "status": "pending",
+      "weight": 1,
+      "days": 5,
+      "evidence": false,
+      "severity": 1
+    },
+    {
+      "title": "Protection from violence plan",
+      "category": "protection",
+      "status": "urgent",
+      "weight": 4,
+      "days": 2,
+      "evidence": false,
+      "severity": 5
+    },
+    {
+      "title": "Voice heard in family decisions",
+      "category": "protection",
+      "status": "progress",
+      "weight": 2,
+      "days": 3,
+      "evidence": false,
+      "severity": 2
+    }
+  ]
+}
